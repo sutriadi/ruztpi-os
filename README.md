@@ -119,6 +119,7 @@ Semua build dan rilis lewat GitHub Actions, tidak perlu mesin lokal.
   jalan bila dimulai dari tab Actions; versi, ukuran, dan checksum di halaman diambil dari rilis yang dipilih.
   `site/browser/rbrowse-proxy.txt` adalah salinan utuh `worker/src/index.js` dari repo Ruztpi Browser; salin ulang bila
   berkas itu berubah.
+  `site/video/welcome-to-ruztpi-os-360p.mp4` adalah video uji 5 detik (H.264 640x360) untuk diunduh dengan `curl`.
 
 ## Membangun sendiri
 
