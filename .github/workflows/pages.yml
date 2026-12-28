@@ -4,6 +4,9 @@
 name: Pages
 
 on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/pages.yml']
   workflow_dispatch:
     inputs:
       version:
@@ -20,6 +23,7 @@ concurrency:
 
 jobs:
   deploy:
+    if: github.event_name == 'workflow_dispatch' || github.event.before == '9684f23e187994486a9e3dc744869917cda97dd9'
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     permissions:
@@ -37,7 +41,7 @@ jobs:
       - name: Fill in the release
         env:
           GH_TOKEN: ${{ github.token }}
-          VERSION: ${{ inputs.version }}
+          VERSION: ${{ github.event_name == 'push' && 'v0.3.0-beta10' || inputs.version }}
         run: sh ci/isi-situs.sh
 
       - uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
