@@ -52,7 +52,7 @@
     <h2>Aplikasi yang sudah terpasang</h2>
     <ul class="aplikasi">
       <li><img src="ikon/ruztpi-fileman.png" width="48" height="48" alt=""><div><b>File Manager</b><span>Jelajahi berkas dan arsip zip</span></div></li>
-      <li><img src="ikon/ruztpi-browser.png" width="48" height="48" alt=""><div><b>Browser</b><span>Halaman web tanpa JavaScript</span></div></li>
+      <li><img src="ikon/ruztpi-browser.png" width="48" height="48" alt=""><div><b>Browser</b><span>Mode Mini untuk koneksi terbatas</span></div></li>
       <li><img src="ikon/ruztpi-editor.png" width="48" height="48" alt=""><div><b>Text Editor</b><span>Tulis catatan dan kode dalam tab</span></div></li>
       <li><img src="ikon/ruztpi-terminal.png" width="48" height="48" alt=""><div><b>Terminal</b><span>Baris perintah dengan tab</span></div></li>
       <li><img src="ikon/ruztpi-cpanel.png" width="48" height="48" alt=""><div><b>Control Panel</b><span>Atur akun, waktu, layar, dan jaringan</span></div></li>
@@ -170,32 +170,53 @@ gunzip -c ruztpi-os-pi1-@VERSION@.img.gz | sudo dd of=/dev/sdX bs=4M status=prog
 
 <section id="browser" class="selang">
   <div class="lebar">
-    <h2>Ruztpi Browser: server perantara gratis</h2>
-    <p>Ruztpi Browser langsung bisa dipakai tanpa pengaturan tambahan. Bila banyak halaman terasa berat, Anda bisa memasang server perantara di akun Cloudflare Anda sendiri. Server itu mengambil halaman, membuang JavaScript dan elemen berat, lalu mengirim hasilnya ke Pi.</p>
-    <p>Semua langkah dikerjakan di peramban, sebaiknya dari PC, dan cukup sekali. Anda tidak perlu membeli domain.</p>
-    <p><a class="tombol" href="browser/rbrowse-proxy.txt">Lihat Script</a></p>
+    <h2>Ruztpi Browser dan mode Mini</h2>
+    <p>Untuk membaca artikel atau mencari informasi di Raspberry Pi 1, gunakan <strong>Mini</strong>.
+      Server menyaring halaman menjadi RBML Lite, lalu Pi menata teks, tautan, tabel, dan formulir sederhana.
+      Gambar baru diunduh saat Anda memintanya. Situs yang bergantung pada JavaScript bisa tampil kosong.</p>
+    <p>Mini memerlukan <a href="https://github.com/dev-sutriadi/oldraspi-browser-mini/releases/tag/v0.9.0">rbrowse 0.9.0</a>
+      atau lebih baru dan satu Worker di akun Cloudflare Free Anda. Cukup siapkan <code>ACCESS_KEY</code>.
+      Mini tidak menjalankan Browser Run dan tidak memerlukan token API atau layanan Images. Tanpa Worker, Anda tetap bisa menjelajah langsung.</p>
+    <p><a class="tombol" href="browser/rbrowse-proxy.txt">Buka skrip Worker untuk disalin</a></p>
+    <h3>Jika sudah punya Worker</h3>
+    <p>Buka Worker lama, pilih <i>Edit code</i>, lalu ganti seluruh kode dengan skrip di atas.
+      Pilih <i>Deploy</i>. Pertahankan alamat dan <code>ACCESS_KEY</code> yang lama.
+      Skrip ini juga melayani versi rbrowse sebelumnya. Lanjutkan ke bagian <a href="#aktifkan-mini">Aktifkan Mini</a>.</p>
+    <h3>Jika baru memasang Worker</h3>
+    <p>Gunakan peramban di PC untuk langkah berikut. Anda tidak perlu membeli domain.</p>
     <ol>
       <li>Buat akun gratis di <a href="https://dash.cloudflare.com/sign-up/workers-and-pages">Cloudflare</a>, lalu buka <a href="https://dash.cloudflare.com/?to=/:account/workers-and-pages">Workers &amp; Pages</a>.</li>
       <li>Pilih <i>Create application</i>, lalu templat <i>Hello World</i>. Beri nama <code>rbrowse-proxy</code> dan pilih <i>Deploy</i>.</li>
-      <li>Pilih <i>Edit code</i> dan hapus seluruh isi contohnya. Buka <a href="browser/rbrowse-proxy.txt">script</a>, tekan Ctrl+A dan Ctrl+C, tempelkan di editor, lalu pilih <i>Deploy</i>.</li>
+      <li>Pilih <i>Edit code</i> dan hapus seluruh isi contohnya. Buka <a href="browser/rbrowse-proxy.txt">skrip</a>, tekan Ctrl+A dan Ctrl+C, tempelkan di editor, lalu pilih <i>Deploy</i>.</li>
       <li>Kembali ke halaman Worker, buka <i>Settings</i>, lalu <i>Variables and Secrets</i>, dan pilih <i>Add</i>. Pilih jenis <i>Secret</i>, isi nama <code>ACCESS_KEY</code>, dan isi nilainya dengan kunci acak buatan Anda, misalnya 32 huruf dan angka. Simpan kunci itu, lalu pilih <i>Deploy</i>.</li>
-      <li>Buka alamat Worker Anda, misalnya <code>https://rbrowse-proxy.namaanda.workers.dev</code>. Bila berhasil, muncul tulisan &ldquo;rbrowse-proxy aktif&rdquo;.</li>
-      <li>Di Ruztpi Browser, tekan Ctrl+koma. Isi <i>Alamat server</i> dengan alamat tadi dan <i>Kunci akses</i> dengan kunci yang sama, lalu pilih <i>Simpan pengaturan</i>.</li>
     </ol>
-    <p>Untuk berhenti memakainya, kosongkan <i>Alamat server</i>.</p>
+    <h3 id="aktifkan-mini">Aktifkan Mini di Raspberry Pi</h3>
+    <ol>
+      <li>Buka alamat Worker Anda, misalnya <code>https://rbrowse-proxy.namaanda.workers.dev</code>.
+        Pastikan ada tulisan <strong>Mini RBML Lite v1 tersedia</strong>. Jika belum, perbarui skrip Worker.</li>
+      <li>Di Ruztpi Browser, tekan <kbd>Ctrl</kbd> + <kbd>,</kbd> atau buka <i>Alat → Pengaturan</i>.
+        Isi <i>Alamat server</i> dan <i>Kunci akses</i>. Centang <i>Mode Mini (RBML Lite)</i>, lalu pilih <i>Simpan pengaturan</i>.</li>
+      <li>Buka artikel atau tekan F5 di tab lama. Pastikan bilah status bertuliskan <strong>Mini</strong>.
+        Untuk melihat gambar, biarkan <i>Muat gambar</i> aktif, klik kanan pada kotak gambar,
+        lalu pilih <i>Muat gambar ini</i> atau <i>Muat semua gambar</i>.</li>
+    </ol>
+    <p>Mini mengabaikan CSS dan JavaScript situs. Saat Mini aktif, Ctrl+J tidak menjalankan Browser Run. Jika isi halaman tidak lengkap atau terlalu besar,
+      hilangkan centang Mini dan muat ulang untuk menggunakan proxy biasa. Kosongkan alamat server untuk kembali ke mode langsung.</p>
     <h3>Alamat, batas, dan keamanan</h3>
     <ul>
       <li>Cloudflare memberi alamat <code>workers.dev</code> gratis. Bagian <code>namaanda</code> bisa diganti di halaman Workers &amp; Pages.</li>
-      <li>Paket gratis dibatasi 100.000 permintaan per hari. Setiap halaman, gambar, dan berkas CSS dihitung satu permintaan.</li>
+      <li><a href="https://developers.cloudflare.com/workers/platform/limits/">Workers Free</a> menyediakan 100.000 permintaan per hari dengan batas waktu CPU 10 milidetik per permintaan.
+        Setiap halaman dan gambar yang diminta melalui Worker ikut dihitung. Mini tidak meminta berkas CSS.
+        Halaman rumit masih bisa melampaui batas CPU. Ukuran dokumen yang diterima Pi dalam Mini dibatasi 1 MiB.</li>
       <li>Tanpa <code>ACCESS_KEY</code>, server menolak semua halaman. Jangan bagikan kunci itu, karena pemegangnya bisa memakai jatah Anda.</li>
-      <li>Halaman yang Anda buka, termasuk isian formulir, lewat akun Cloudflare Anda. Script ini tidak menyimpannya.</li>
+      <li>Halaman yang Anda buka, termasuk isian formulir, lewat akun Cloudflare Anda. Gunakan mode langsung untuk data sensitif.</li>
     </ul>
-    <h3>Opsional: halaman yang membutuhkan JavaScript</h3>
-    <p>Ctrl+J di Ruztpi Browser meminta Cloudflare menjalankan JavaScript halaman, lalu mengirim hasilnya. Untuk mengaktifkannya:</p>
+    <h3>Opsional di luar Mini untuk halaman yang membutuhkan JavaScript</h3>
+    <p>Matikan Mini terlebih dahulu. Ctrl+J di Ruztpi Browser meminta Cloudflare menjalankan JavaScript halaman, lalu mengirim hasilnya. Untuk mengaktifkannya:</p>
     <ol>
       <li>Di <a href="https://dash.cloudflare.com/profile/api-tokens">API Tokens</a>, buat token khusus dengan izin akun <i>Browser Run</i> dan akses <i>Edit</i>.</li>
       <li>Salin <i>Account ID</i> dari halaman Workers &amp; Pages.</li>
-      <li>Seperti langkah 4 di atas, tambahkan dua Secret: <code>CF_API_TOKEN</code> berisi token itu dan <code>CF_ACCOUNT_ID</code> berisi Account ID.</li>
+      <li>Di <i>Settings → Variables and Secrets</i> pada Worker, tambahkan dua <i>Secret</i>, <code>CF_API_TOKEN</code> berisi token itu dan <code>CF_ACCOUNT_ID</code> berisi Account ID.</li>
     </ol>
     <p>Paket gratis memberi 10 menit per hari, paling cepat satu permintaan setiap 10 detik.</p>
   </div>
