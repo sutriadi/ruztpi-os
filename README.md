@@ -22,7 +22,7 @@ Raspberry Pi Ltd.
 - **Desktop:** Ruztpi Desktop (`rdesk`), taskbar sekaligus pengatur jendela. IceWM hanya cadangan bila rdesk gagal.
 - **Aplikasi Ruztpi:** File Manager, Browser, Text Editor, Terminal, Control Panel, APK Manager, Task Manager, Disk,
   Picture Viewer, Paint, PDF, Player, Calculator, Clock, Mail, dan Solitaire. Player memutar musik; dukungan video diaktifkan dari dalam Player.
-- **Dipasang terpisah lewat APK Manager:** Scanner, Berbagi, Typing, Arena, Marberry, Edu, Blocks, serta seri ArtCraft (WordCraft, GridCraft, DeckCraft).
+- **Dipasang terpisah lewat APK Manager:** Scanner, Berbagi, Typing, Arena, Marberry, Edu, Blocks, Al-Qur'an, Drawen, JigCard, Education, Virtual Keyboard, serta seri ArtCraft (WordCraft, GridCraft, DeckCraft).
 - **Terminal:** nano, Midnight Commander (`mc`), helix, htop, bottom, ripgrep, fd, bat, eza, uutils coreutils, sudo-rs.
 - **Lainnya:** FreeRDP (remote desktop), dan fastfetch berlogo Ruztpi untuk ringkasan sistem: ketik `neofetch` atau `rfetch`.
 
