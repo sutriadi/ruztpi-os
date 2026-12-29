@@ -1,0 +1,165 @@
+{
+  "bahasa": {
+    "kode": "en",
+    "lain": "../",
+    "lain_kode": "id",
+    "lain_nama": "Bahasa Indonesia"
+  },
+  "kepala": {
+    "title1": "Ruztpi OS, a lightweight desktop for the Raspberry Pi 1",
+    "deskripsi1": "A desktop operating system for the Raspberry Pi 1: Alpine Linux with Ruztpi Desktop and {jumlah} lightweight apps."
+  },
+  "menu": {
+    "tautan1": "Video",
+    "tautan2": "Apps",
+    "tautan3": "Pi models",
+    "tautan4": "Install",
+    "tautan5": "Browser",
+    "tautan6": "Help",
+    "aria-label1": "Page"
+  },
+  "utama": {
+    "h11": "Put your Raspberry Pi 1 back to work as a desktop computer",
+    "p1": "Ruztpi OS is Alpine Linux with a desktop and {jumlah} apps made for a 700 MHz processor and 512 MB of RAM. The interface of the system is in Indonesian.",
+    "p2": "<a class=\"tombol\" href=\"https://github.com/sutriadi/ruztpi-os/releases/download/@VERSION@/ruztpi-os-pi1-@VERSION@.img.gz\">Download @VERSION@</a>",
+    "p3": "@SIZE@ MB, for an SD card of 2 GB or more (8 GB or more to get the Data partition). <a href=\"https://github.com/sutriadi/ruztpi-os/releases\">All versions</a>",
+    "figcaption1": "Five apps open on a Raspberry Pi 1 Model B, using 102 MB of memory.",
+    "alt1": "Ruztpi Desktop with APK Manager, Terminal, File Manager, Disk, Task Manager and the Start menu open"
+  },
+  "video": {
+    "h21": "Video: from SD card to trying the apps",
+    "p1": "<a href=\"https://youtu.be/-c0F3AYijyA\">Watch on YouTube</a>",
+    "title1": "Ruztpi OS tutorial video"
+  },
+  "aplikasi": {
+    "h21": "Preinstalled apps",
+    "h31": "Available as separate installs",
+    "p1": "These apps are not in the image. Install them with APK Manager using the package name shown under each one.",
+    "p2": "Other Alpine Linux apps can be installed with APK Manager. Ruztpi app updates arrive through <code>apk upgrade</code>, without rewriting the SD card."
+  },
+  "galeri": {
+    "h21": "How it looks on a Raspberry Pi 1",
+    "figcaption1": "Office documents with WordCraft and PDF. WordCraft is installed separately with APK Manager.",
+    "figcaption2": "Marberry, Solitaire and Blocks. Marberry and Blocks are installed separately with APK Manager.",
+    "figcaption3": "Player playing an MP3, with the sound settings in Control Panel.",
+    "figcaption4": "Paint and Picture Viewer.",
+    "figcaption5": "Control Panel for display, network, accounts, keyboard and system.",
+    "figcaption6": "Calculator, Text Editor and Clock.",
+    "alt1": "WordCraft and PDF showing the same report",
+    "alt2": "Marberry, Solitaire and Blocks open together",
+    "alt3": "Player playing an MP3 next to the Control Panel sound settings",
+    "alt4": "Paint and Picture Viewer",
+    "alt5": "Control Panel with the Display, Network, Users, Mouse/Keyboard and System windows open",
+    "alt6": "Calculator, Text Editor and Clock open together"
+  },
+  "model": {
+    "h21": "Supported Pi models",
+    "th1": "Model",
+    "th2": "Status",
+    "td1": "Raspberry Pi 1 B and B+ (512 MB)",
+    "td2": "Supported",
+    "td3": "Raspberry Pi 1 A and A+, Zero, Zero W",
+    "td4": "Same processor, but not tested yet. The built-in WiFi of the Zero W is not supported yet.",
+    "td5": "Raspberry Pi 2 and newer",
+    "td6": "Not supported",
+    "p1": "The internet connection uses an Ethernet cable or USB tethering from an Android phone."
+  },
+  "pasang": {
+    "h21": "How to install",
+    "p1": "Assume that writing the image erases the whole SD card, so back up important files first. For the Ruztpi OS Data partition, see <a href=\"#data\">Your files on Windows</a>.",
+    "h31": "Windows, macOS or Linux with an app",
+    "li1": "Download the image above. You do not need to extract it.",
+    "li2": "Open <a href=\"https://www.raspberrypi.com/software/\">Raspberry Pi Imager</a> or <a href=\"https://etcher.balena.io/\">balenaEtcher</a>, then select that file. In Imager, the option is called <i>Use custom</i>.",
+    "li3": "Choose the SD card and start writing. If Imager offers extra settings, choose <i>No</i>.",
+    "h32": "Linux with a terminal",
+    "p2": "Replace <code>/dev/sdX</code> with your SD card; <code>lsblk</code> shows its name.",
+    "h33": "First boot",
+    "p3": "Insert the SD card, connect a keyboard, mouse and monitor, then power on the Pi. The welcome screen asks for your name, time zone and keyboard layout, and offers a new password. If you leave the new password empty, the user <code>pi</code> keeps the default password <code>ruztpi</code>. The desktop opens after that. The SD card is divided automatically: 4 GB for the system, the rest for the Data partition.",
+    "p4": "SSH is off by default. Everyone knows the default password, so change it first in Control Panel, under Users (<i>Pengguna</i>), before you turn SSH on. To turn it on, open Control Panel, choose System (<i>Sistem</i>), then tick <i>Izinkan masuk lewat SSH</i> (allow login over SSH).",
+    "alt1": "Ruztpi OS splash screen while the computer starts"
+  },
+  "data": {
+    "h21": "Your files on Windows",
+    "p1": "On an SD card of 8 GB or more, the Dokumen (documents), Gambar (pictures), Media, Video and Unduhan (downloads) folders are kept on the Data partition. Put that card in a card reader and Windows shows it as a drive named <b>RUZTPI-DATA</b>.",
+    "li1": "Shut the Pi down from the Start menu before you remove the card.",
+    "li2": "If Windows offers to format another drive on the same card, choose <i>Cancel</i>. That is the system partition, which Windows cannot read.",
+    "li3": "When a newer image is written to the same card, the existing Data partition is used again without being formatted. Apps and settings are still erased. Back up important files first, because formatting the card or writing another OS can erase Data."
+  },
+  "browser": {
+    "h21": "Ruztpi Browser and Mini mode",
+    "p1": "To read articles or look things up on a Raspberry Pi 1, use <strong>Mini</strong>. A server filters each page into RBML Lite, then the Pi lays out text, links, tables and simple forms. Images are downloaded only when you ask for them. Sites that depend on JavaScript may look empty.",
+    "p2": "Mini needs <a href=\"https://github.com/dev-sutriadi/oldraspi-browser-mini/releases/tag/v0.9.0\">rbrowse 0.9.0</a> or newer and one Worker in your Cloudflare Free account. You only need to set <code>ACCESS_KEY</code>. Mini does not run Browser Run and needs no API token or Images service. Without a Worker, you can still browse directly.",
+    "p3": "<a class=\"tombol\" href=\"browser/rbrowse-proxy.txt\">Open the Worker script to copy</a>",
+    "h31": "If you already have a Worker",
+    "p4": "Open your old Worker, choose <i>Edit code</i>, then replace all of the code with the script above. Choose <i>Deploy</i>. Keep your old address and <code>ACCESS_KEY</code>. This script also serves earlier rbrowse versions. Continue with <a href=\"#aktifkan-mini\">Turn on Mini</a>.",
+    "h32": "If you are setting up a new Worker",
+    "p5": "Use a browser on a PC for these steps. You do not need to buy a domain.",
+    "li1": "Create a free account at <a href=\"https://dash.cloudflare.com/sign-up/workers-and-pages\">Cloudflare</a>, then open <a href=\"https://dash.cloudflare.com/?to=/:account/workers-and-pages\">Workers &amp; Pages</a>.",
+    "li2": "Choose <i>Create application</i>, then the <i>Hello World</i> template. Name it <code>rbrowse-proxy</code> and choose <i>Deploy</i>.",
+    "li3": "Choose <i>Edit code</i> and delete all of the example code. Open the <a href=\"browser/rbrowse-proxy.txt\">script</a>, press Ctrl+A and Ctrl+C, paste it into the editor, then choose <i>Deploy</i>.",
+    "li4": "Go back to the Worker page, open <i>Settings</i>, then <i>Variables and Secrets</i>, and choose <i>Add</i>. Pick the type <i>Secret</i>, enter the name <code>ACCESS_KEY</code>, and set its value to a random key of your own, for example 32 letters and digits. Keep that key, then choose <i>Deploy</i>.",
+    "h33": "Turn on Mini on the Raspberry Pi",
+    "li5": "Open your Worker address, for example <code>https://rbrowse-proxy.yourname.workers.dev</code>. Check that it says <strong>Mini RBML Lite v1 tersedia</strong> (available). If not, update the Worker script.",
+    "li6": "In Ruztpi Browser, press <kbd>Ctrl</kbd> + <kbd>,</kbd> or open <i>Alat → Pengaturan</i> (Tools → Settings). Fill in <i>Alamat server</i> (server address) and <i>Kunci akses</i> (access key). Tick <i>Mode Mini (RBML Lite)</i>, then choose <i>Simpan pengaturan</i> (save settings).",
+    "li7": "Open an article, or press F5 in an old tab. Check that the status bar says <strong>Mini</strong>. To see images, leave <i>Muat gambar</i> (load images) on, right-click an image box, then choose <i>Muat gambar ini</i> (load this image) or <i>Muat semua gambar</i> (load all images).",
+    "p6": "Mini ignores the site's CSS and JavaScript. While Mini is on, Ctrl+J does not run Browser Run. If a page is incomplete or too large, untick Mini and reload to use the normal proxy. Clear the server address to go back to direct mode.",
+    "h34": "Address, limits and security",
+    "li8": "Cloudflare gives you a free <code>workers.dev</code> address. You can change the <code>yourname</code> part on the Workers &amp; Pages page.",
+    "li9": "<a href=\"https://developers.cloudflare.com/workers/platform/limits/\">Workers Free</a> allows 100,000 requests a day with a CPU time limit of 10 milliseconds per request. Every page and image requested through the Worker counts. Mini does not request CSS files. Complex pages can still exceed the CPU limit. In Mini, documents received by the Pi are limited to 1 MiB.",
+    "li10": "Without the <code>ACCESS_KEY</code>, the server refuses every page. Do not share the key, because whoever has it can use up your quota.",
+    "li11": "The pages you open, including what you type into forms, go through your Cloudflare account. Use direct mode for sensitive data.",
+    "h35": "Optional, outside Mini, for pages that need JavaScript",
+    "p7": "Turn Mini off first. Ctrl+J in Ruztpi Browser asks Cloudflare to run the page's JavaScript and send back the result. To enable it:",
+    "li12": "In <a href=\"https://dash.cloudflare.com/profile/api-tokens\">API Tokens</a>, create a custom token with the account permission <i>Browser Run</i> and <i>Edit</i> access.",
+    "li13": "Copy the <i>Account ID</i> from the Workers &amp; Pages page.",
+    "li14": "In <i>Settings → Variables and Secrets</i> of the Worker, add two <i>Secret</i>, <code>CF_API_TOKEN</code> with that token, and <code>CF_ACCOUNT_ID</code> with the Account ID.",
+    "p8": "The free plan gives 10 minutes a day, at most one request every 10 seconds."
+  },
+  "bantuan": {
+    "h21": "Found a problem?",
+    "p1": "<a href=\"https://github.com/sutriadi/ruztpi-os/issues/new\">Open a report on GitHub</a> and include:",
+    "li1": "your Pi model and the Ruztpi OS version, written in <code>/etc/ruztpi-os-release</code>;",
+    "li2": "what you were doing when the problem appeared, and a photo of the screen if you can;",
+    "li3": "the output of <code>logread | tail -50</code>, before you restart the Pi."
+  },
+  "kaki": {
+    "p1": "Ruztpi OS is not an official Raspberry Pi project and is not affiliated with it. Raspberry Pi is a trademark of Raspberry Pi Ltd.",
+    "p2": "<a href=\"https://github.com/sutriadi/ruztpi-os\">Image source code</a> <a href=\"https://apkrepo.sutriadi.com\">Package repository</a>",
+    "p3": "Made by <a href=\"https://sutriadi.com\">sutriadi.com</a>"
+  },
+  "bawaan": [
+    { "ikon": "ruztpi-fileman", "nama": "File Manager", "ket": "Browse files and zip archives" },
+    { "ikon": "ruztpi-browser", "nama": "Browser", "ket": "Mini mode for limited connections" },
+    { "ikon": "ruztpi-editor", "nama": "Text Editor", "ket": "Write notes and code in tabs" },
+    { "ikon": "ruztpi-terminal", "nama": "Terminal", "ket": "A command line with tabs" },
+    { "ikon": "ruztpi-cpanel", "nama": "Control Panel", "ket": "Manage accounts, time, display and network" },
+    { "ikon": "ruztpi-apkman", "nama": "APK Manager", "ket": "Install and remove apps" },
+    { "ikon": "ruztpi-taskman", "nama": "Task Manager", "ket": "Watch CPU and RAM" },
+    { "ikon": "ruztpi-disk", "nama": "Disk", "ket": "Mount and eject USB drives" },
+    { "ikon": "ruztpi-picview", "nama": "Picture Viewer", "ket": "View photos and pictures" },
+    { "ikon": "ruztpi-paint", "nama": "Paint", "ket": "Pixel drawing and screenshots" },
+    { "ikon": "ruztpi-pdf", "nama": "PDF", "ket": "Read PDF documents" },
+    { "ikon": "ruztpi-player", "nama": "Player", "ket": "Play music; video can be enabled" },
+    { "ikon": "ruztpi-calc", "nama": "Calculator", "ket": "Quick calculations" },
+    { "ikon": "ruztpi-clock", "nama": "Clock", "ket": "Clock, calendar and alarms" },
+    { "ikon": "ruztpi-solitaire", "nama": "Solitaire", "ket": "Klondike and FreeCell" },
+    { "ikon": "ruztpi-mail", "nama": "Mail", "ket": "Read and write email" }
+  ],
+  "terpisah": [
+    { "ikon": "ruztpi-wordcraft", "nama": "WordCraft", "ket": "Word processor for documents", "paket": "ruztpi-wordcraft" },
+    { "ikon": "ruztpi-gridcraft", "nama": "GridCraft", "ket": "Spreadsheets and calculations", "paket": "ruztpi-gridcraft" },
+    { "ikon": "ruztpi-deckcraft", "nama": "DeckCraft", "ket": "Make slide presentations", "paket": "ruztpi-deckcraft" },
+    { "ikon": "ruztpi-scanner", "nama": "Scanner", "ket": "Scan documents to PDF and text", "paket": "rscan" },
+    { "ikon": "ruztpi-share", "nama": "Berbagi (sharing)", "ket": "Send files to phones and PCs", "paket": "rshare" },
+    { "ikon": "ruztpi-typing", "nama": "Typing", "ket": "Learn ten-finger typing", "paket": "rtype" },
+    { "ikon": "ruztpi-arena", "nama": "Arena", "ket": "Mouse and keyboard practice", "paket": "rarena" },
+    { "ikon": "ruztpi-marberry", "nama": "Marberry", "ket": "A platformer adventure", "paket": "rmberry" },
+    { "ikon": "ruztpi-edu", "nama": "Edu", "ket": "Sums, cards and the clock", "paket": "redu" },
+    { "ikon": "ruztpi-blocks", "nama": "Blocks", "ket": "Stack the falling blocks", "paket": "rblocks" },
+    { "ikon": "ruztpi-quran", "nama": "Al-Qur'an", "ket": "Text, translation and recitation", "paket": "rquran" },
+    { "ikon": "ruztpi-drawen", "nama": "Drawen", "ket": "A whiteboard for sketches and diagrams", "paket": "rdrawen" },
+    { "ikon": "ruztpi-jigcard", "nama": "JigCard", "ket": "Picture card puzzles", "paket": "rjigcard" },
+    { "ikon": "ruztpi-education", "nama": "Education", "ket": "Five offline learning apps", "paket": "ruztpi-education" },
+    { "ikon": "ruztpi-vkeyboard", "nama": "Virtual Keyboard", "ket": "An on-screen keyboard", "paket": "rvkbd" }
+  ]
+}

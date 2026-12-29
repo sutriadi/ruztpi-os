@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="{{bahasa.kode}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-t="kepala.title1">{{kepala.title1}}</title>
+<meta name="description" content="{{kepala.deskripsi1}}" data-t-content="kepala.deskripsi1">
+<link rel="alternate" hreflang="id" href="https://ruztpios.sutriadi.com/">
+<link rel="alternate" hreflang="en" href="https://ruztpios.sutriadi.com/en/">
+<link rel="icon" href="ikon/ruztpi-desktop.png">
+<link rel="stylesheet" href="gaya.css">
+</head>
+<body>
+<header class="atas">
+  <div class="lebar">
+    <a class="nama" href="#awal"><img src="ikon/ruztpi-desktop.png" width="32" height="32" alt="">Ruztpi OS</a>
+    <nav aria-label="{{menu.aria-label1}}" data-t-aria-label="menu.aria-label1">
+      <a href="#video" data-t="menu.tautan1">{{menu.tautan1}}</a>
+      <a href="#aplikasi" data-t="menu.tautan2">{{menu.tautan2}}</a>
+      <a href="#model" data-t="menu.tautan3">{{menu.tautan3}}</a>
+      <a href="#pasang" data-t="menu.tautan4">{{menu.tautan4}}</a>
+      <a href="#browser" data-t="menu.tautan5">{{menu.tautan5}}</a>
+      <a href="#bantuan" data-t="menu.tautan6">{{menu.tautan6}}</a>
+      <a href="{{bahasa.lain}}" lang="{{bahasa.lain_kode}}" hreflang="{{bahasa.lain_kode}}">{{bahasa.lain_nama}}</a>
+    </nav>
+  </div>
+</header>
+
+<main id="awal">
+<section class="utama">
+  <div class="lebar">
+    <div class="ajakan">
+      <h1 data-t="utama.h11">{{utama.h11}}</h1>
+      <p data-t="utama.p1">{{utama.p1}}</p>
+      <p data-t="utama.p2">{{utama.p2}}</p>
+      <p class="kecil" data-t="utama.p3">{{utama.p3}}</p>
+    </div>
+    <figure>
+      <a href="gambar/desktop.png"><img class="layar" src="gambar/desktop.png" width="1366" height="768" alt="{{utama.alt1}}" data-t-alt="utama.alt1"></a>
+      <figcaption data-t="utama.figcaption1">{{utama.figcaption1}}</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="video" class="selang">
+  <div class="lebar">
+    <h2 data-t="video.h21">{{video.h21}}</h2>
+    <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/-c0F3AYijyA" title="{{video.title1}}" data-t-title="video.title1" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <p data-t="video.p1">{{video.p1}}</p>
+  </div>
+</section>
+
+<section id="aplikasi">
+  <div class="lebar">
+    <h2 data-t="aplikasi.h21">{{aplikasi.h21}}</h2>
+    <ul class="aplikasi" data-daftar="bawaan">
+{{#bawaan}}
+    </ul>
+    <h3 data-t="aplikasi.h31">{{aplikasi.h31}}</h3>
+    <p data-t="aplikasi.p1">{{aplikasi.p1}}</p>
+    <ul class="aplikasi" data-daftar="terpisah">
+{{#terpisah}}
+    </ul>
+    <p data-t="aplikasi.p2">{{aplikasi.p2}}</p>
+  </div>
+</section>
+
+<section class="selang">
+  <div class="lebar">
+    <h2 data-t="galeri.h21">{{galeri.h21}}</h2>
+    <div class="galeri">
+      <figure>
+        <a href="gambar/perkantoran.png"><img src="gambar/perkantoran.png" width="1366" height="768" loading="lazy" alt="{{galeri.alt1}}" data-t-alt="galeri.alt1"></a>
+        <figcaption data-t="galeri.figcaption1">{{galeri.figcaption1}}</figcaption>
+      </figure>
+      <figure>
+        <a href="gambar/permainan.png"><img src="gambar/permainan.png" width="1366" height="768" loading="lazy" alt="{{galeri.alt2}}" data-t-alt="galeri.alt2"></a>
+        <figcaption data-t="galeri.figcaption2">{{galeri.figcaption2}}</figcaption>
+      </figure>
+      <figure>
+        <a href="gambar/multimedia.png"><img src="gambar/multimedia.png" width="1366" height="768" loading="lazy" alt="{{galeri.alt3}}" data-t-alt="galeri.alt3"></a>
+        <figcaption data-t="galeri.figcaption3">{{galeri.figcaption3}}</figcaption>
+      </figure>
+      <figure>
+        <a href="gambar/grafis.png"><img src="gambar/grafis.png" width="1366" height="768" loading="lazy" alt="{{galeri.alt4}}" data-t-alt="galeri.alt4"></a>
+        <figcaption data-t="galeri.figcaption4">{{galeri.figcaption4}}</figcaption>
+      </figure>
+      <figure>
+        <a href="gambar/pengaturan.png"><img src="gambar/pengaturan.png" width="1366" height="768" loading="lazy" alt="{{galeri.alt5}}" data-t-alt="galeri.alt5"></a>
+        <figcaption data-t="galeri.figcaption5">{{galeri.figcaption5}}</figcaption>
+      </figure>
+      <figure>
+        <a href="gambar/aksesori.png"><img src="gambar/aksesori.png" width="1366" height="768" loading="lazy" alt="{{galeri.alt6}}" data-t-alt="galeri.alt6"></a>
+        <figcaption data-t="galeri.figcaption6">{{galeri.figcaption6}}</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="model">
+  <div class="lebar">
+    <h2 data-t="model.h21">{{model.h21}}</h2>
+    <table>
+      <thead><tr><th scope="col" data-t="model.th1">{{model.th1}}</th><th scope="col" data-t="model.th2">{{model.th2}}</th></tr></thead>
+      <tbody>
+        <tr><td data-t="model.td1">{{model.td1}}</td><td data-t="model.td2">{{model.td2}}</td></tr>
+        <tr><td data-t="model.td3">{{model.td3}}</td><td data-t="model.td4">{{model.td4}}</td></tr>
+        <tr><td data-t="model.td5">{{model.td5}}</td><td data-t="model.td6">{{model.td6}}</td></tr>
+      </tbody>
+    </table>
+    <p data-t="model.p1">{{model.p1}}</p>
+  </div>
+</section>
+
+<section id="pasang" class="selang">
+  <div class="lebar">
+    <h2 data-t="pasang.h21">{{pasang.h21}}</h2>
+    <p data-t="pasang.p1">{{pasang.p1}}</p>
+    <h3 data-t="pasang.h31">{{pasang.h31}}</h3>
+    <ol>
+      <li data-t="pasang.li1">{{pasang.li1}}</li>
+      <li data-t="pasang.li2">{{pasang.li2}}</li>
+      <li data-t="pasang.li3">{{pasang.li3}}</li>
+    </ol>
+    <h3 data-t="pasang.h32">{{pasang.h32}}</h3>
+    <p data-t="pasang.p2">{{pasang.p2}}</p>
+<pre tabindex="0"><code>echo "@SHA256@  ruztpi-os-pi1-@VERSION@.img.gz" | sha256sum -c
+gunzip -c ruztpi-os-pi1-@VERSION@.img.gz | sudo dd of=/dev/sdX bs=4M status=progress conv=fsync</code></pre>
+    <h3 data-t="pasang.h33">{{pasang.h33}}</h3>
+    <div class="pertama">
+      <p data-t="pasang.p3">{{pasang.p3}}</p>
+      <img src="gambar/splash.png" width="800" height="480" alt="{{pasang.alt1}}" data-t-alt="pasang.alt1">
+    </div>
+    <p data-t="pasang.p4">{{pasang.p4}}</p>
+  </div>
+</section>
+
+<section id="data">
+  <div class="lebar">
+    <h2 data-t="data.h21">{{data.h21}}</h2>
+    <p data-t="data.p1">{{data.p1}}</p>
+    <ul>
+      <li data-t="data.li1">{{data.li1}}</li>
+      <li data-t="data.li2">{{data.li2}}</li>
+      <li data-t="data.li3">{{data.li3}}</li>
+    </ul>
+  </div>
+</section>
+
+<section id="browser" class="selang">
+  <div class="lebar">
+    <h2 data-t="browser.h21">{{browser.h21}}</h2>
+    <p data-t="browser.p1">{{browser.p1}}</p>
+    <p data-t="browser.p2">{{browser.p2}}</p>
+    <p data-t="browser.p3">{{browser.p3}}</p>
+    <h3 data-t="browser.h31">{{browser.h31}}</h3>
+    <p data-t="browser.p4">{{browser.p4}}</p>
+    <h3 data-t="browser.h32">{{browser.h32}}</h3>
+    <p data-t="browser.p5">{{browser.p5}}</p>
+    <ol>
+      <li data-t="browser.li1">{{browser.li1}}</li>
+      <li data-t="browser.li2">{{browser.li2}}</li>
+      <li data-t="browser.li3">{{browser.li3}}</li>
+      <li data-t="browser.li4">{{browser.li4}}</li>
+    </ol>
+    <h3 id="aktifkan-mini" data-t="browser.h33">{{browser.h33}}</h3>
+    <ol>
+      <li data-t="browser.li5">{{browser.li5}}</li>
+      <li data-t="browser.li6">{{browser.li6}}</li>
+      <li data-t="browser.li7">{{browser.li7}}</li>
+    </ol>
+    <p data-t="browser.p6">{{browser.p6}}</p>
+    <h3 data-t="browser.h34">{{browser.h34}}</h3>
+    <ul>
+      <li data-t="browser.li8">{{browser.li8}}</li>
+      <li data-t="browser.li9">{{browser.li9}}</li>
+      <li data-t="browser.li10">{{browser.li10}}</li>
+      <li data-t="browser.li11">{{browser.li11}}</li>
+    </ul>
+    <h3 data-t="browser.h35">{{browser.h35}}</h3>
+    <p data-t="browser.p7">{{browser.p7}}</p>
+    <ol>
+      <li data-t="browser.li12">{{browser.li12}}</li>
+      <li data-t="browser.li13">{{browser.li13}}</li>
+      <li data-t="browser.li14">{{browser.li14}}</li>
+    </ol>
+    <p data-t="browser.p8">{{browser.p8}}</p>
+  </div>
+</section>
+
+<section id="bantuan">
+  <div class="lebar">
+    <h2 data-t="bantuan.h21">{{bantuan.h21}}</h2>
+    <p data-t="bantuan.p1">{{bantuan.p1}}</p>
+    <ul>
+      <li data-t="bantuan.li1">{{bantuan.li1}}</li>
+      <li data-t="bantuan.li2">{{bantuan.li2}}</li>
+      <li data-t="bantuan.li3">{{bantuan.li3}}</li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="lebar">
+    <p data-t="kaki.p1">{{kaki.p1}}</p>
+    <p data-t="kaki.p2">{{kaki.p2}}</p>
+    <p data-t="kaki.p3">{{kaki.p3}}</p>
+  </div>
+</footer>
+<script src="{{skrip}}" data-json="{{json}}" data-akar="{{akar}}" defer></script>
+</body>
+</html>

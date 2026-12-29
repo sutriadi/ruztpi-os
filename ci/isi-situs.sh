@@ -1,5 +1,6 @@
 #!/bin/sh
-# Fill the version, size (MB) and SHA-256 of a release into site/index.html. Used by pages.yml.
+# Fill the version, size (MB) and SHA-256 of a release into site/data/*.json, then build both language
+# pages from them. Used by pages.yml.
 # Needs gh. GITHUB_REPOSITORY is owner/name; VERSION is a tag, or empty for the latest stable release.
 set -eu
 api="repos/$GITHUB_REPOSITORY/releases"
@@ -10,8 +11,12 @@ set -- $(gh api "$api/tags/$VERSION" --jq ".assets[] | select(.name == \"$img\")
 [ $# = 2 ] || { echo "$img is not attached to release $VERSION" >&2; exit 1; }
 sum=${2#sha256:}
 [ "${#sum}" = 64 ] || { echo "no SHA-256 for $img" >&2; exit 1; }
-sed -i "s/@VERSION@/$VERSION/g; s/@SIZE@/$((($1 + 500000) / 1000000))/g; s/@SHA256@/$sum/g" site/index.html
-if grep -n '@[A-Z0-9]*@' site/index.html; then echo "placeholder left on the page" >&2; exit 1; fi
+fill="s/@VERSION@/$VERSION/g; s/@SIZE@/$((($1 + 500000) / 1000000))/g; s/@SHA256@/$sum/g"
+# The JSON first: its version in the pages is a hash of the filled file.
+sed -i "$fill" site/data/id.json site/data/en.json
+python3 ci/buat-situs.py
+sed -i "$fill" site/index.html site/en/index.html
+if grep -n '@[A-Z0-9]*@' site/index.html site/en/index.html site/data/id.json site/data/en.json; then echo "placeholder left on the page" >&2; exit 1; fi
 echo "site: $VERSION, $1 bytes, $sum"
 
 # The sample files of the image, for "ruztpi-example-files" on older images. It reads SHA256SUMS, so
