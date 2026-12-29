@@ -10,5 +10,5 @@ Dipasang terpisah lewat APK Manager: `rscan rshare rtype rarena rmberry redu rbl
 (`ruztpi-wordcraft`, `ruztpi-gridcraft`, `ruztpi-deckcraft`).
 
 Aplikasi baru tidak otomatis masuk image; tanyakan dulu kepada pemilik proyek. Yang bawaan ditambahkan ke
-`PKGS_RUZTPI` di `build.sh`, `ci/verify-rootfs.sh`, README, dan daftar aplikasi di `site/index.html`
-(beserta jumlahnya). Situs diterbitkan setelah image yang sesuai dirilis.
+`PKGS_RUZTPI` di `build.sh`, `ci/verify-rootfs.sh`, README, dan daftar aplikasi di `site/data/id.json`
+dan `site/data/en.json` (jumlahnya dihitung sendiri). Situs diterbitkan setelah image yang sesuai dirilis.

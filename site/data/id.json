@@ -1,0 +1,165 @@
+{
+  "bahasa": {
+    "kode": "id",
+    "lain": "en/",
+    "lain_kode": "en",
+    "lain_nama": "English"
+  },
+  "kepala": {
+    "title1": "Ruztpi OS, desktop ringan untuk Raspberry Pi 1",
+    "deskripsi1": "Sistem operasi desktop untuk Raspberry Pi 1: Alpine Linux dengan Ruztpi Desktop dan {jumlah} aplikasi ringan."
+  },
+  "menu": {
+    "tautan1": "Video",
+    "tautan2": "Aplikasi",
+    "tautan3": "Model Pi",
+    "tautan4": "Cara pasang",
+    "tautan5": "Browser",
+    "tautan6": "Bantuan",
+    "aria-label1": "Halaman"
+  },
+  "utama": {
+    "h11": "Pakai lagi Raspberry Pi 1 Anda sebagai komputer desktop",
+    "p1": "Ruztpi OS adalah Alpine Linux dengan desktop dan {jumlah} aplikasi yang dibuat untuk prosesor 700 MHz dan RAM 512 MB.",
+    "p2": "<a class=\"tombol\" href=\"https://github.com/sutriadi/ruztpi-os/releases/download/@VERSION@/ruztpi-os-pi1-@VERSION@.img.gz\">Unduh @VERSION@</a>",
+    "p3": "@SIZE@ MB, untuk kartu SD 2 GB atau lebih (8 GB atau lebih supaya ada partisi Data). <a href=\"https://github.com/sutriadi/ruztpi-os/releases\">Semua versi</a>",
+    "figcaption1": "Lima aplikasi terbuka di Raspberry Pi 1 Model B, dengan 102 MB memori terpakai.",
+    "alt1": "Ruztpi Desktop dengan APK Manager, Terminal, File Manager, Disk, Task Manager, dan menu Start terbuka"
+  },
+  "video": {
+    "h21": "Video: dari kartu SD sampai mencoba aplikasi",
+    "p1": "<a href=\"https://youtu.be/-c0F3AYijyA\">Tonton di YouTube</a>",
+    "title1": "Video tutorial Ruztpi OS"
+  },
+  "aplikasi": {
+    "h21": "Aplikasi yang sudah terpasang",
+    "h31": "Tersedia lewat instalasi terpisah",
+    "p1": "Aplikasi ini tidak ada di dalam image. Pasang lewat APK Manager dengan nama paket yang tertulis di bawahnya.",
+    "p2": "Aplikasi Alpine Linux lain bisa dipasang lewat APK Manager. Pembaruan aplikasi Ruztpi datang lewat <code>apk upgrade</code>, tanpa menulis ulang kartu SD."
+  },
+  "galeri": {
+    "h21": "Tampilannya di Raspberry Pi 1",
+    "figcaption1": "Dokumen kantor dengan WordCraft dan PDF. WordCraft dipasang terpisah lewat APK Manager.",
+    "figcaption2": "Marberry, Solitaire, dan Blocks. Marberry dan Blocks dipasang terpisah lewat APK Manager.",
+    "figcaption3": "Player memutar MP3, dengan pengaturan suara di Control Panel.",
+    "figcaption4": "Paint dan Picture Viewer.",
+    "figcaption5": "Control Panel untuk layar, jaringan, akun, keyboard, dan sistem.",
+    "figcaption6": "Calculator, Text Editor, dan Clock.",
+    "alt1": "WordCraft dan PDF menampilkan laporan yang sama",
+    "alt2": "Marberry, Solitaire, dan Blocks terbuka bersamaan",
+    "alt3": "Player memutar MP3 di samping pengaturan suara Control Panel",
+    "alt4": "Paint dan Picture Viewer",
+    "alt5": "Control Panel dengan jendela Layar, Jaringan, Pengguna, Mouse/Keyboard, dan Sistem terbuka",
+    "alt6": "Calculator, Text Editor, dan Clock terbuka bersamaan"
+  },
+  "model": {
+    "h21": "Model Pi yang didukung",
+    "th1": "Model",
+    "th2": "Status",
+    "td1": "Raspberry Pi 1 B dan B+ (512 MB)",
+    "td2": "Didukung",
+    "td3": "Raspberry Pi 1 A dan A+, Zero, Zero W",
+    "td4": "Prosesornya sama, tetapi belum diuji. WiFi bawaan Zero W belum didukung.",
+    "td5": "Raspberry Pi 2 dan yang lebih baru",
+    "td6": "Tidak didukung",
+    "p1": "Internet tersambung lewat kabel Ethernet atau USB tethering dari ponsel Android."
+  },
+  "pasang": {
+    "h21": "Cara memasang",
+    "p1": "Anggap menulis image menghapus seluruh isi kartu SD, jadi cadangkan dulu berkas penting. Khusus partisi Data dari Ruztpi OS, lihat <a href=\"#data\">Berkas Anda di Windows</a>.",
+    "h31": "Windows, macOS, atau Linux dengan aplikasi",
+    "li1": "Unduh image di atas. Berkasnya tidak perlu diekstrak.",
+    "li2": "Buka <a href=\"https://www.raspberrypi.com/software/\">Raspberry Pi Imager</a> atau <a href=\"https://etcher.balena.io/\">balenaEtcher</a>, lalu pilih berkas itu. Di Imager, pilihannya bernama <i>Use custom</i>.",
+    "li3": "Pilih kartu SD dan mulai menulis. Bila Imager menawarkan pengaturan tambahan, pilih <i>No</i>.",
+    "h32": "Linux dengan terminal",
+    "p2": "Ganti <code>/dev/sdX</code> dengan kartu SD Anda; <code>lsblk</code> menampilkan namanya.",
+    "h33": "Saat pertama menyala",
+    "p3": "Pasang kartu SD, keyboard, mouse, dan monitor, lalu nyalakan Pi. Layar sambutan meminta nama, zona waktu, dan tata letak keyboard, serta menawarkan kata sandi baru. Bila kata sandi baru dikosongkan, pengguna <code>pi</code> tetap memakai kata sandi bawaan <code>ruztpi</code>. Setelah itu desktop terbuka. Ruang kartu SD dibagi otomatis: 4 GB untuk sistem, sisanya untuk partisi Data.",
+    "p4": "SSH mati secara bawaan. Kata sandi bawaan diketahui semua orang, jadi ganti dulu di Control Panel, bagian Pengguna, sebelum menyalakan SSH. Untuk menyalakannya, buka Control Panel, pilih Sistem, lalu centang <i>Izinkan masuk lewat SSH</i>.",
+    "alt1": "Layar pembuka Ruztpi OS saat komputer sedang memulai"
+  },
+  "data": {
+    "h21": "Berkas Anda di Windows",
+    "p1": "Pada kartu SD 8 GB atau lebih, folder Dokumen, Gambar, Media, Video, dan Unduhan disimpan di partisi Data. Colokkan kartu itu ke card reader, dan Windows menampilkannya sebagai drive bernama <b>RUZTPI-DATA</b>.",
+    "li1": "Matikan Pi lewat menu Start sebelum mencabut kartu.",
+    "li2": "Bila Windows menawarkan memformat drive lain dari kartu yang sama, pilih <i>Cancel</i>. Itu partisi sistem, yang tidak bisa dibaca Windows.",
+    "li3": "Saat image versi baru ditulis ke kartu yang sama, partisi Data yang sudah ada dipakai lagi tanpa diformat. Aplikasi dan pengaturan tetap terhapus. Cadangkan berkas penting dulu, karena memformat kartu atau menulis OS lain bisa menghapus Data."
+  },
+  "browser": {
+    "h21": "Ruztpi Browser dan mode Mini",
+    "p1": "Untuk membaca artikel atau mencari informasi di Raspberry Pi 1, gunakan <strong>Mini</strong>.\n      Server menyaring halaman menjadi RBML Lite, lalu Pi menata teks, tautan, tabel, dan formulir sederhana.\n      Gambar baru diunduh saat Anda memintanya. Situs yang bergantung pada JavaScript bisa tampil kosong.",
+    "p2": "Mini memerlukan <a href=\"https://github.com/dev-sutriadi/oldraspi-browser-mini/releases/tag/v0.9.0\">rbrowse 0.9.0</a>\n      atau lebih baru dan satu Worker di akun Cloudflare Free Anda. Cukup siapkan <code>ACCESS_KEY</code>.\n      Mini tidak menjalankan Browser Run dan tidak memerlukan token API atau layanan Images. Tanpa Worker, Anda tetap bisa menjelajah langsung.",
+    "p3": "<a class=\"tombol\" href=\"browser/rbrowse-proxy.txt\">Buka skrip Worker untuk disalin</a>",
+    "h31": "Jika sudah punya Worker",
+    "p4": "Buka Worker lama, pilih <i>Edit code</i>, lalu ganti seluruh kode dengan skrip di atas.\n      Pilih <i>Deploy</i>. Pertahankan alamat dan <code>ACCESS_KEY</code> yang lama.\n      Skrip ini juga melayani versi rbrowse sebelumnya. Lanjutkan ke bagian <a href=\"#aktifkan-mini\">Aktifkan Mini</a>.",
+    "h32": "Jika baru memasang Worker",
+    "p5": "Gunakan peramban di PC untuk langkah berikut. Anda tidak perlu membeli domain.",
+    "li1": "Buat akun gratis di <a href=\"https://dash.cloudflare.com/sign-up/workers-and-pages\">Cloudflare</a>, lalu buka <a href=\"https://dash.cloudflare.com/?to=/:account/workers-and-pages\">Workers &amp; Pages</a>.",
+    "li2": "Pilih <i>Create application</i>, lalu templat <i>Hello World</i>. Beri nama <code>rbrowse-proxy</code> dan pilih <i>Deploy</i>.",
+    "li3": "Pilih <i>Edit code</i> dan hapus seluruh isi contohnya. Buka <a href=\"browser/rbrowse-proxy.txt\">skrip</a>, tekan Ctrl+A dan Ctrl+C, tempelkan di editor, lalu pilih <i>Deploy</i>.",
+    "li4": "Kembali ke halaman Worker, buka <i>Settings</i>, lalu <i>Variables and Secrets</i>, dan pilih <i>Add</i>. Pilih jenis <i>Secret</i>, isi nama <code>ACCESS_KEY</code>, dan isi nilainya dengan kunci acak buatan Anda, misalnya 32 huruf dan angka. Simpan kunci itu, lalu pilih <i>Deploy</i>.",
+    "h33": "Aktifkan Mini di Raspberry Pi",
+    "li5": "Buka alamat Worker Anda, misalnya <code>https://rbrowse-proxy.namaanda.workers.dev</code>.\n        Pastikan ada tulisan <strong>Mini RBML Lite v1 tersedia</strong>. Jika belum, perbarui skrip Worker.",
+    "li6": "Di Ruztpi Browser, tekan <kbd>Ctrl</kbd> + <kbd>,</kbd> atau buka <i>Alat → Pengaturan</i>.\n        Isi <i>Alamat server</i> dan <i>Kunci akses</i>. Centang <i>Mode Mini (RBML Lite)</i>, lalu pilih <i>Simpan pengaturan</i>.",
+    "li7": "Buka artikel atau tekan F5 di tab lama. Pastikan bilah status bertuliskan <strong>Mini</strong>.\n        Untuk melihat gambar, biarkan <i>Muat gambar</i> aktif, klik kanan pada kotak gambar,\n        lalu pilih <i>Muat gambar ini</i> atau <i>Muat semua gambar</i>.",
+    "p6": "Mini mengabaikan CSS dan JavaScript situs. Saat Mini aktif, Ctrl+J tidak menjalankan Browser Run. Jika isi halaman tidak lengkap atau terlalu besar,\n      hilangkan centang Mini dan muat ulang untuk menggunakan proxy biasa. Kosongkan alamat server untuk kembali ke mode langsung.",
+    "h34": "Alamat, batas, dan keamanan",
+    "li8": "Cloudflare memberi alamat <code>workers.dev</code> gratis. Bagian <code>namaanda</code> bisa diganti di halaman Workers &amp; Pages.",
+    "li9": "<a href=\"https://developers.cloudflare.com/workers/platform/limits/\">Workers Free</a> menyediakan 100.000 permintaan per hari dengan batas waktu CPU 10 milidetik per permintaan.\n        Setiap halaman dan gambar yang diminta melalui Worker ikut dihitung. Mini tidak meminta berkas CSS.\n        Halaman rumit masih bisa melampaui batas CPU. Ukuran dokumen yang diterima Pi dalam Mini dibatasi 1 MiB.",
+    "li10": "Tanpa <code>ACCESS_KEY</code>, server menolak semua halaman. Jangan bagikan kunci itu, karena pemegangnya bisa memakai jatah Anda.",
+    "li11": "Halaman yang Anda buka, termasuk isian formulir, lewat akun Cloudflare Anda. Gunakan mode langsung untuk data sensitif.",
+    "h35": "Opsional di luar Mini untuk halaman yang membutuhkan JavaScript",
+    "p7": "Matikan Mini terlebih dahulu. Ctrl+J di Ruztpi Browser meminta Cloudflare menjalankan JavaScript halaman, lalu mengirim hasilnya. Untuk mengaktifkannya:",
+    "li12": "Di <a href=\"https://dash.cloudflare.com/profile/api-tokens\">API Tokens</a>, buat token khusus dengan izin akun <i>Browser Run</i> dan akses <i>Edit</i>.",
+    "li13": "Salin <i>Account ID</i> dari halaman Workers &amp; Pages.",
+    "li14": "Di <i>Settings → Variables and Secrets</i> pada Worker, tambahkan dua <i>Secret</i>, <code>CF_API_TOKEN</code> berisi token itu dan <code>CF_ACCOUNT_ID</code> berisi Account ID.",
+    "p8": "Paket gratis memberi 10 menit per hari, paling cepat satu permintaan setiap 10 detik."
+  },
+  "bantuan": {
+    "h21": "Menemukan masalah?",
+    "p1": "<a href=\"https://github.com/sutriadi/ruztpi-os/issues/new\">Buat laporan di GitHub</a> dan sertakan:",
+    "li1": "model Pi Anda dan versi Ruztpi OS, yang tertulis di <code>/etc/ruztpi-os-release</code>;",
+    "li2": "apa yang Anda lakukan sampai masalahnya muncul, dan bila bisa, foto layarnya;",
+    "li3": "hasil perintah <code>logread | tail -50</code>, sebelum Pi dimulai ulang."
+  },
+  "kaki": {
+    "p1": "Ruztpi OS bukan proyek resmi Raspberry Pi dan tidak berafiliasi dengannya. Raspberry Pi adalah merek dagang Raspberry Pi Ltd.",
+    "p2": "<a href=\"https://github.com/sutriadi/ruztpi-os\">Kode sumber image</a> <a href=\"https://apkrepo.sutriadi.com\">Repositori paket</a>",
+    "p3": "Dibuat oleh <a href=\"https://sutriadi.com\">sutriadi.com</a>"
+  },
+  "bawaan": [
+    { "ikon": "ruztpi-fileman", "nama": "File Manager", "ket": "Jelajahi berkas dan arsip zip" },
+    { "ikon": "ruztpi-browser", "nama": "Browser", "ket": "Mode Mini untuk koneksi terbatas" },
+    { "ikon": "ruztpi-editor", "nama": "Text Editor", "ket": "Tulis catatan dan kode dalam tab" },
+    { "ikon": "ruztpi-terminal", "nama": "Terminal", "ket": "Baris perintah dengan tab" },
+    { "ikon": "ruztpi-cpanel", "nama": "Control Panel", "ket": "Atur akun, waktu, layar, dan jaringan" },
+    { "ikon": "ruztpi-apkman", "nama": "APK Manager", "ket": "Pasang dan hapus aplikasi" },
+    { "ikon": "ruztpi-taskman", "nama": "Task Manager", "ket": "Pantau CPU dan RAM" },
+    { "ikon": "ruztpi-disk", "nama": "Disk", "ket": "Pasang dan lepas flashdisk" },
+    { "ikon": "ruztpi-picview", "nama": "Picture Viewer", "ket": "Lihat foto dan gambar" },
+    { "ikon": "ruztpi-paint", "nama": "Paint", "ket": "Gambar piksel dan tangkapan layar" },
+    { "ikon": "ruztpi-pdf", "nama": "PDF", "ket": "Baca dokumen PDF" },
+    { "ikon": "ruztpi-player", "nama": "Player", "ket": "Putar musik; video bisa diaktifkan" },
+    { "ikon": "ruztpi-calc", "nama": "Calculator", "ket": "Hitung cepat" },
+    { "ikon": "ruztpi-clock", "nama": "Clock", "ket": "Jam, kalender, dan alarm" },
+    { "ikon": "ruztpi-solitaire", "nama": "Solitaire", "ket": "Klondike dan FreeCell" },
+    { "ikon": "ruztpi-mail", "nama": "Mail", "ket": "Baca dan tulis email" }
+  ],
+  "terpisah": [
+    { "ikon": "ruztpi-wordcraft", "nama": "WordCraft", "ket": "Pengolah kata untuk dokumen", "paket": "ruztpi-wordcraft" },
+    { "ikon": "ruztpi-gridcraft", "nama": "GridCraft", "ket": "Lembar kerja dan perhitungan", "paket": "ruztpi-gridcraft" },
+    { "ikon": "ruztpi-deckcraft", "nama": "DeckCraft", "ket": "Buat slide presentasi", "paket": "ruztpi-deckcraft" },
+    { "ikon": "ruztpi-scanner", "nama": "Scanner", "ket": "Pindai dokumen ke PDF dan teks", "paket": "rscan" },
+    { "ikon": "ruztpi-share", "nama": "Berbagi", "ket": "Kirim berkas ke ponsel dan PC", "paket": "rshare" },
+    { "ikon": "ruztpi-typing", "nama": "Typing", "ket": "Belajar mengetik sepuluh jari", "paket": "rtype" },
+    { "ikon": "ruztpi-arena", "nama": "Arena", "ket": "Latihan mouse dan keyboard", "paket": "rarena" },
+    { "ikon": "ruztpi-marberry", "nama": "Marberry", "ket": "Petualangan platformer", "paket": "rmberry" },
+    { "ikon": "ruztpi-edu", "nama": "Edu", "ket": "Berhitung, kartu, dan jam", "paket": "redu" },
+    { "ikon": "ruztpi-blocks", "nama": "Blocks", "ket": "Susun balok yang jatuh", "paket": "rblocks" },
+    { "ikon": "ruztpi-quran", "nama": "Al-Qur'an", "ket": "Teks, terjemahan, dan murattal", "paket": "rquran" },
+    { "ikon": "ruztpi-drawen", "nama": "Drawen", "ket": "Papan tulis untuk sketsa dan diagram", "paket": "rdrawen" },
+    { "ikon": "ruztpi-jigcard", "nama": "JigCard", "ket": "Susun kartu bergambar", "paket": "rjigcard" },
+    { "ikon": "ruztpi-education", "nama": "Education", "ket": "Lima aplikasi belajar luring", "paket": "ruztpi-education" },
+    { "ikon": "ruztpi-vkeyboard", "nama": "Virtual Keyboard", "ket": "Keyboard di layar", "paket": "rvkbd" }
+  ]
+}

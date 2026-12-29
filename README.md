@@ -118,6 +118,9 @@ Semua build dan rilis lewat GitHub Actions, tidak perlu mesin lokal.
 
 - **Situs** ([pages.yml](.github/workflows/pages.yml)): menerbitkan `site/` ke https://ruztpios.sutriadi.com. Hanya
   jalan bila dimulai dari tab Actions; versi, ukuran, dan checksum di halaman diambil dari rilis yang dipilih.
+  Teks dan daftar aplikasi ada di `site/data/id.json` dan `site/data/en.json`; tata letaknya di
+  `ci/templat-situs.html`. `python3 ci/buat-situs.py` membuat `site/index.html` dan `site/en/index.html`.
+  Halaman memuat ulang JSON itu dengan versi dari isinya (`?v=...`), dan tetap terbaca tanpa JavaScript.
   `site/browser/rbrowse-proxy.txt` adalah salinan utuh `worker/src/index.js` dari repo Ruztpi Browser; salin ulang bila
   berkas itu berubah.
   `site/video/welcome-to-ruztpi-os-360p.mp4` adalah video uji 5 detik (H.264 640x360) untuk diunduh dengan `curl`.

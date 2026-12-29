@@ -3,3 +3,7 @@ work/
 *.img.gz
 dist/
 splash/target/
+# Built by ci/buat-situs.py
+site/index.html
+site/en/
+site/contoh/
